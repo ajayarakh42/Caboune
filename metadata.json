@@ -1,0 +1,6 @@
+{
+  "name": "Pune Cabs",
+  "description": "Reliable Pune local cab, Pune-Mumbai taxi, and outstation cab service with direct WhatsApp booking and transparent fare estimation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
